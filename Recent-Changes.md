@@ -4,9 +4,9 @@
 
 Up to 10 recently updated Wiki documents. Each date reflects the latest edit to either language version.
 
+- 2026-11-26 · [Process graph grounding evaluation](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding)
 - 2026-11-26 · [Development and testing](https://github.com/VolkovDani/project-creator/wiki/Development)
 - 2026-11-26 · [Verification and benchmarks](https://github.com/VolkovDani/project-creator/wiki/Verification)
-- 2026-11-26 · [Process graph grounding evaluation](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding)
 - 2026-11-25 · [Engineering and architecture](https://github.com/VolkovDani/project-creator/wiki/Engineering)
 - 2026-11-25 · [Архитектурные контракты](https://github.com/VolkovDani/project-creator/wiki/Architecture-Contracts)
 - 2026-11-25 · [ADR\-001: PostgreSQL и pgvector для MVP](https://github.com/VolkovDani/project-creator/wiki/ADR-001)

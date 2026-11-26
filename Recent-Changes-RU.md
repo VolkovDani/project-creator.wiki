@@ -4,9 +4,9 @@
 
 До 10 недавно обновлённых документов Wiki. Дата показывает последнюю правку в любой языковой версии.
 
+- 2026-11-26 · [Проверка графов процессов по источникам](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding-RU)
 - 2026-11-26 · [Разработка и проверки](https://github.com/VolkovDani/project-creator/wiki/Development-RU)
 - 2026-11-26 · [Проверки и замеры](https://github.com/VolkovDani/project-creator/wiki/Verification-RU)
-- 2026-11-26 · [Проверка графов процессов по источникам](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding-RU)
 - 2026-11-25 · [Разработка и архитектура](https://github.com/VolkovDani/project-creator/wiki/Engineering-RU)
 - 2026-11-25 · [Архитектурные контракты](https://github.com/VolkovDani/project-creator/wiki/Architecture-Contracts)
 - 2026-11-25 · [ADR\-001: PostgreSQL и pgvector для MVP](https://github.com/VolkovDani/project-creator/wiki/ADR-001)
