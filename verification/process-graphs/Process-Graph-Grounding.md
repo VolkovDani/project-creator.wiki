@@ -32,3 +32,9 @@ Keep the current profile limits and the existing bounded split when a response i
 Check both endpoint labels against the cited source. Match words with case folding and conservative grammatical equivalence. For example, `требуется` and `требует` can share an explicitly recognized form. Reject vocabulary absent from the source, generic placeholders, and ordering without explicit sequence evidence. Keep literal clauses when model candidates are rejected or cover other sources. Preserve the original quote and version when rendering or exporting the result.
 
 [Synthetic regression work item](https://github.com/VolkovDani/project-creator/issues/381)
+
+## Verification after implementation
+
+On Project Creator revision `f35ba2b`, a run for the same project term inspected 69 requirements. All eight batches completed successfully. The partial draft contained 12 nodes and eight cited edges. The existing diagram layout placed the nodes on three levels, with three confirmed paths of three nodes. The earlier placeholder transition and the link based on a shortened role were absent.
+
+The local model profile and token budgets stayed the same. The graph preserves the complete actor label in a user-story request and keeps the exact source wording in its citations. [Implementation and tests](https://github.com/VolkovDani/project-creator/pull/384)
