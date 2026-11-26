@@ -366,6 +366,13 @@ so an automatic merge does not cause another CI run on `main` or refresh caches
 from that push. PR checks remain the basis for merging; caches are still refreshed
 on ordinary pushes/manual merges to `main`.
 
+### Wiki recent changes
+
+The Wiki lists up to ten recently updated documents. A change to either language
+version updates the date for the document. The list refreshes after Wiki edits,
+with a daily check for missed events. Maintainers can run a manual refresh from
+the `main` branch. [Recent changes](https://github.com/VolkovDani/project-creator/wiki/Recent-Changes) · [Wiki recent changes workflow](https://github.com/VolkovDani/project-creator/actions/workflows/wiki-recent-changes.yml)
+
 ### Preparing Source + Compose v0.1.0
 
 The manual `Draft prerelease` workflow runs only from `main`. It validates the
