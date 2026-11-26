@@ -2,11 +2,17 @@
 
 [English](https://github.com/VolkovDani/project-creator/wiki/Recent-Changes)
 
-До 10 последних изменений Wiki, начиная с самого нового.
+До 10 недавно обновлённых документов Wiki. Дата показывает последнюю правку в любой языковой версии.
 
-- 2026-11-26 · [Add recent changes to the Wiki sidebar](https://github.com/VolkovDani/project-creator/wiki/_compare/4f3350c9b78c825b976239dea471ef3bb1651772...1c3af2c73862e17e63e7a0650e08f20c03bd7770)
-- 2026-11-26 · [Document process graph grounding evaluation](https://github.com/VolkovDani/project-creator/wiki/_compare/66778c656244e410a750c5c54875aaf3083cfa0d...4f3350c9b78c825b976239dea471ef3bb1651772)
-- 2026-11-25 · [docs\(wiki\): organize Project Creator documentation](https://github.com/VolkovDani/project-creator/wiki/_compare/6fb795339ad0a6a41ef1039b8e6d07295c0d35e9...66778c656244e410a750c5c54875aaf3083cfa0d)
-- 2026-11-25 · [Initial Home page](https://github.com/VolkovDani/project-creator/wiki/Home/6fb795339ad0a6a41ef1039b8e6d07295c0d35e9)
+- 2026-11-26 · [Проверки и замеры](https://github.com/VolkovDani/project-creator/wiki/Verification-RU)
+- 2026-11-26 · [Проверка графов процессов по источникам](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding-RU)
+- 2026-11-25 · [Разработка и архитектура](https://github.com/VolkovDani/project-creator/wiki/Engineering-RU)
+- 2026-11-25 · [Архитектурные контракты](https://github.com/VolkovDani/project-creator/wiki/Architecture-Contracts)
+- 2026-11-25 · [ADR\-001: PostgreSQL и pgvector для MVP](https://github.com/VolkovDani/project-creator/wiki/ADR-001)
+- 2026-11-25 · [ADR\-002: явный локальный генератор OpenVINO GenAI на Intel NPU](https://github.com/VolkovDani/project-creator/wiki/ADR-002)
+- 2026-11-25 · [ADR\-003: очередь связанных/всех пар и переиспользование сравнений](https://github.com/VolkovDani/project-creator/wiki/ADR-003)
+- 2026-11-25 · [ADR\-004: Курсорные списки и виртуализация](https://github.com/VolkovDani/project-creator/wiki/ADR-004)
+- 2026-11-25 · [ADR\-005: долговечная фоновая индексация](https://github.com/VolkovDani/project-creator/wiki/ADR-005)
+- 2026-11-25 · [ADR\-006: Компактные live\-снимки анализа](https://github.com/VolkovDani/project-creator/wiki/ADR-006)
 
 [Полная история Wiki](https://github.com/VolkovDani/project-creator/wiki/_history)
