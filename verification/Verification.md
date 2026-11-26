@@ -17,3 +17,7 @@ Acceptance fixtures, classification evaluation and analysis measurements.
 | Document | RU | EN |
 | --- | --- | --- |
 | Classification evaluator | [RU](https://github.com/VolkovDani/project-creator/wiki/Classification-Evaluator-RU) | [EN](https://github.com/VolkovDani/project-creator/wiki/Classification-Evaluator) |
+
+## Process graphs
+
+- [Process graph grounding evaluation](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding) · [RU](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding-RU)

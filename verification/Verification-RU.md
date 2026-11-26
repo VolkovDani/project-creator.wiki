@@ -17,3 +17,7 @@
 | Документ | RU | EN |
 | --- | --- | --- |
 | Оценка классификации | [RU](https://github.com/VolkovDani/project-creator/wiki/Classification-Evaluator-RU) | [EN](https://github.com/VolkovDani/project-creator/wiki/Classification-Evaluator) |
+
+## Графы процессов
+
+- [Проверка графов процессов по источникам](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding-RU) · [EN](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding)
