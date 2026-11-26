@@ -1,5 +1,6 @@
 **[Project Creator](https://github.com/VolkovDani/project-creator/wiki/Home)** · [EN](https://github.com/VolkovDani/project-creator/wiki/Home-en)
 
+- [Недавние изменения](https://github.com/VolkovDani/project-creator/wiki/Recent-Changes-RU) · [EN](https://github.com/VolkovDani/project-creator/wiki/Recent-Changes)
 - [О проекте](https://github.com/VolkovDani/project-creator/wiki/Overview-RU) · [EN](https://github.com/VolkovDani/project-creator/wiki/Overview)
 - [Установка и эксплуатация](https://github.com/VolkovDani/project-creator/wiki/Getting-Started-RU) · [EN](https://github.com/VolkovDani/project-creator/wiki/Getting-Started)
 - [Работа с требованиями](https://github.com/VolkovDani/project-creator/wiki/Requirements-RU) · [EN](https://github.com/VolkovDani/project-creator/wiki/Requirements)
