@@ -8,6 +8,7 @@ Start with [CLI installation](https://github.com/VolkovDani/project-creator/wiki
 
 | Section | Contents |
 | --- | --- |
+| [Recent changes](https://github.com/VolkovDani/project-creator/wiki/Recent-Changes) | Up to ten recent Wiki edits. |
 | [Overview](https://github.com/VolkovDani/project-creator/wiki/Overview) | Project goals, roadmap and an overview of the local application. |
 | [Installation and operations](https://github.com/VolkovDani/project-creator/wiki/Getting-Started) | Installation, upgrades, troubleshooting and backups. |
 | [Working with requirements](https://github.com/VolkovDani/project-creator/wiki/Requirements) | Search, analysis, summaries, classification and glossary. |

@@ -8,6 +8,7 @@
 
 | Раздел | Содержание |
 | --- | --- |
+| [Недавние изменения](https://github.com/VolkovDani/project-creator/wiki/Recent-Changes-RU) | До десяти последних правок Wiki. |
 | [О проекте](https://github.com/VolkovDani/project-creator/wiki/Overview-RU) | Цели проекта, дорожная карта и обзор возможностей. |
 | [Установка и эксплуатация](https://github.com/VolkovDani/project-creator/wiki/Getting-Started-RU) | Запуск, обновление, диагностика и резервные копии. |
 | [Работа с требованиями](https://github.com/VolkovDani/project-creator/wiki/Requirements-RU) | Поиск, анализ, выжимки, классификация и словарь проекта. |
