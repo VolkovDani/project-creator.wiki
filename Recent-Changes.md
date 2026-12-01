@@ -4,6 +4,7 @@
 
 Up to 10 recently updated Wiki documents. Each date reflects the latest edit to either language version.
 
+- 2026-12-01 · [Project Creator v0\.2\.0 — From requirements to test cases](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-0)
 - 2026-11-26 · [Process graph grounding evaluation](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding)
 - 2026-11-26 · [Development and testing](https://github.com/VolkovDani/project-creator/wiki/Development)
 - 2026-11-26 · [Verification and benchmarks](https://github.com/VolkovDani/project-creator/wiki/Verification)
@@ -13,6 +14,5 @@ Up to 10 recently updated Wiki documents. Each date reflects the latest edit to 
 - 2026-11-25 · [ADR\-002: явный локальный генератор OpenVINO GenAI на Intel NPU](https://github.com/VolkovDani/project-creator/wiki/ADR-002)
 - 2026-11-25 · [ADR\-003: очередь связанных/всех пар и переиспользование сравнений](https://github.com/VolkovDani/project-creator/wiki/ADR-003)
 - 2026-11-25 · [ADR\-004: Курсорные списки и виртуализация](https://github.com/VolkovDani/project-creator/wiki/ADR-004)
-- 2026-11-25 · [ADR\-005: долговечная фоновая индексация](https://github.com/VolkovDani/project-creator/wiki/ADR-005)
 
 [Full Wiki history](https://github.com/VolkovDani/project-creator/wiki/_history)
