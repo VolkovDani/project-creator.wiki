@@ -131,6 +131,10 @@ Model → Supported range → Saved limits
 - After a restart, background analysis claims jobs, recovers interrupted runs and activates pending replacements only in workspaces enabled by the current token configuration. The same scope applies to automatic history cleanup. [#445](https://github.com/VolkovDani/project-creator/pull/445)
 - If the last subscriber disconnects before a change notification is delivered, the client marks affected lists stale. Reopening them fetches fresh data. [#444](https://github.com/VolkovDani/project-creator/pull/444)
 
+## Quality of assistant suggestions
+
+In a fixed evaluation of test-case drafting and review, Qwen2.5 7B passed 2 of 6 scenarios and YandexGPT 5 Lite 8B Instruct Q4_K_M passed 0 of 6. In a separate impact review of four synthetic cases, Qwen2.5 7B suggested edits with accurate citations for both affected cases and left the unchanged and ambiguous branches untouched. These results apply to the examples evaluated. Before saving, check suggested steps, expected results and citations against the requirement revision. [Drafting and review](https://github.com/VolkovDani/project-creator/pull/434) · [Impact review](https://github.com/VolkovDani/project-creator/pull/435)
+
 ## Hardware compatibility
 
 GPU and NPU confirmations apply to individual combinations of hardware, driver and runtime. [Hardware reports](https://github.com/VolkovDani/project-creator/issues/22)
