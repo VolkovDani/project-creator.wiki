@@ -4,6 +4,7 @@
 
 Up to 10 recently updated Wiki documents. Each date reflects the latest edit to either language version.
 
+- 2026-12-01 · [Project Creator v0\.2\.1 — Requirement classification with local vLLM](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-1)
 - 2026-12-01 · [Project Creator v0\.2\.0 — From requirements to test cases](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-0)
 - 2026-11-26 · [Process graph grounding evaluation](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding)
 - 2026-11-26 · [Development and testing](https://github.com/VolkovDani/project-creator/wiki/Development)
@@ -13,6 +14,5 @@ Up to 10 recently updated Wiki documents. Each date reflects the latest edit to 
 - 2026-11-25 · [ADR\-001: PostgreSQL и pgvector для MVP](https://github.com/VolkovDani/project-creator/wiki/ADR-001)
 - 2026-11-25 · [ADR\-002: явный локальный генератор OpenVINO GenAI на Intel NPU](https://github.com/VolkovDani/project-creator/wiki/ADR-002)
 - 2026-11-25 · [ADR\-003: очередь связанных/всех пар и переиспользование сравнений](https://github.com/VolkovDani/project-creator/wiki/ADR-003)
-- 2026-11-25 · [ADR\-004: Курсорные списки и виртуализация](https://github.com/VolkovDani/project-creator/wiki/ADR-004)
 
 [Full Wiki history](https://github.com/VolkovDani/project-creator/wiki/_history)
