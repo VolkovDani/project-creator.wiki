@@ -4,6 +4,7 @@
 
 До 10 недавно обновлённых документов Wiki. Дата показывает последнюю правку в любой языковой версии.
 
+- 2026-12-02 · [Project Creator v0\.2\.2 — Защищённые контейнеры фронтенда](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-2-RU)
 - 2026-12-01 · [Project Creator v0\.2\.1 — Классификация требований с локальным vLLM](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-1-RU)
 - 2026-12-01 · [Project Creator v0\.2\.0 — От требования до тест\-кейса](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-0-RU)
 - 2026-11-26 · [Проверка графов процессов по источникам](https://github.com/VolkovDani/project-creator/wiki/Process-Graph-Grounding-RU)
@@ -13,6 +14,5 @@
 - 2026-11-25 · [Архитектурные контракты](https://github.com/VolkovDani/project-creator/wiki/Architecture-Contracts)
 - 2026-11-25 · [ADR\-001: PostgreSQL и pgvector для MVP](https://github.com/VolkovDani/project-creator/wiki/ADR-001)
 - 2026-11-25 · [ADR\-002: явный локальный генератор OpenVINO GenAI на Intel NPU](https://github.com/VolkovDani/project-creator/wiki/ADR-002)
-- 2026-11-25 · [ADR\-003: очередь связанных/всех пар и переиспользование сравнений](https://github.com/VolkovDani/project-creator/wiki/ADR-003)
 
 [Полная история Wiki](https://github.com/VolkovDani/project-creator/wiki/_history)
