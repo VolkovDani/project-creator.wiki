@@ -4,6 +4,7 @@
 
 Up to 10 recently updated Wiki documents. Each date reflects the latest edit to either language version.
 
+- 2026-12-03 · [Project Creator v0\.2\.3 — Dependency security updates](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-3)
 - 2026-12-02 · [Project Creator v0\.2\.2 — Hardened frontend containers](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-2)
 - 2026-12-01 · [Project Creator v0\.2\.1 — Requirement classification with local vLLM](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-1)
 - 2026-12-01 · [Project Creator v0\.2\.0 — From requirements to test cases](https://github.com/VolkovDani/project-creator/wiki/Release-Notes-v0-2-0)
@@ -13,6 +14,5 @@ Up to 10 recently updated Wiki documents. Each date reflects the latest edit to 
 - 2026-11-25 · [Engineering and architecture](https://github.com/VolkovDani/project-creator/wiki/Engineering)
 - 2026-11-25 · [Архитектурные контракты](https://github.com/VolkovDani/project-creator/wiki/Architecture-Contracts)
 - 2026-11-25 · [ADR\-001: PostgreSQL и pgvector для MVP](https://github.com/VolkovDani/project-creator/wiki/ADR-001)
-- 2026-11-25 · [ADR\-002: явный локальный генератор OpenVINO GenAI на Intel NPU](https://github.com/VolkovDani/project-creator/wiki/ADR-002)
 
 [Full Wiki history](https://github.com/VolkovDani/project-creator/wiki/_history)
