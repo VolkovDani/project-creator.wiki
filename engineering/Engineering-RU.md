@@ -4,6 +4,8 @@
 
 Архитектурные контракты, ADR, локальная разработка и CI.
 
+[Права доступа и архив проектов — решения по #452](https://github.com/VolkovDani/project-creator/wiki/Access-Decisions-452-RU)
+
 ## Компоненты
 
 ```mermaid

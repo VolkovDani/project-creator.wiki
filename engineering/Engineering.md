@@ -4,6 +4,8 @@
 
 Architecture contracts, ADRs, local development and CI.
 
+[Project access and archive decisions for #452](https://github.com/VolkovDani/project-creator/wiki/Access-Decisions-452)
+
 ## Components
 
 ```mermaid
